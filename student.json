@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Azmeer",
+        "roll_number": 11,
+        "cgpa": 3.92
+    },
+    {
+        "name": "Areeb",
+        "roll_number": 17,
+        "cgpa": 3.65
+    },
+    {
+        "name": "Usman",
+        "roll_number": 24,
+        "cgpa": 3.48
+    }
+]
